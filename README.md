@@ -18,7 +18,7 @@ and macOS. Six modules:
 | `sys.process` | `process` | child processes on pipes or a pseudo-terminal (a POSIX pty, Windows' ConPTY) | os/exec |
 
 ```goose
-import sys from "SorinS/osgoose@v0.9.4";
+import sys from "SorinS/osgoose@v0.9.5";
 
 fn main() {
     print(sys::hostname(), ": ", sys::uname().sysname, " ", sys::uname().release);
